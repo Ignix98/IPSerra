@@ -1,6 +1,6 @@
 ---
 import { getLocalizedCollection, getEntryPath } from "../../i18n/content";
-import { Button } from "../ui/button";
+import { buttonVariants } from "../ui/button";
 import { formateLocalDate } from "../../lib/utils";
 import { ArrowRight } from "lucide-react";
 import { getLanguage, getUI, locales, localizePath } from "../../i18n/utils";
@@ -49,7 +49,7 @@ projects = projects.slice(0, 3);
     })
   }
 
-  <a href={localizePath("/projects", language)}>
-    <Button variant="link" className="pl-0">{t.more}</Button>
+  <a href={localizePath("/projects", language)} class={buttonVariants({ variant: "link", className: "self-start pl-0" })}>
+    {t.more}
   </a>
 </div>
